@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divesh Zope | Data Engineer Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+}
+
+body{
+background:#020617;
+color:white;
+overflow:hidden;
+}
+
+#bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+.container{
+height:100vh;
+overflow-y:scroll;
+scroll-snap-type:y mandatory;
+}
+
+.section{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px;
+scroll-snap-align:start;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(20px);
+border-radius:25px;
+padding:40px;
+max-width:900px;
+box-shadow:0 20px 60px rgba(0,0,0,.5);
+transition:transform .2s;
+}
+
+h2{
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+.lock{
+text-align:center;
+}
+
+.profile{
+width:160px;
+height:160px;
+border-radius:50%;
+border:4px solid #38bdf8;
+object-fit:cover;
+margin:20px 0;
+}
+
+.time{
+font-size:70px;
+}
+
+.date{
+opacity:.7;
+margin-bottom:20px;
+}
+
+.typing{
+font-size:22px;
+color:#38bdf8;
+height:30px;
+}
+
+.unlock{
+margin-top:30px;
+opacity:.7;
+animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(10px)}
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.project a{
+display:block;
+margin:10px 0;
+padding:12px;
+border-radius:10px;
+background:linear-gradient(90deg,#38bdf8,#9333ea);
+color:white;
+text-decoration:none;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+background:linear-gradient(90deg,#38bdf8,#9333ea);
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="container">
+
+<!-- LOCK SCREEN -->
+
+<section class="section">
+
+<div class="card lock">
+
+<div class="time" id="time"></div>
+<div class="date" id="date"></div>
+
+<img src="profile.jpg" class="profile">
+
+<h1>Divesh Zope</h1>
+
+<div class="typing" id="typing"></div>
+
+<p>Pune, India | +91 7391029238</p>
+
+<p>
+<a href="https://github.com/DiveshZope08" style="color:#38bdf8">GitHub</a> |
+<a href="https://www.linkedin.com/in/divesh-zope/" style="color:#38bdf8">LinkedIn</a>
+</p>
+
+<div class="unlock">⬇ Swipe / Scroll</div>
+
+</div>
+
+</section>
+
+<!-- SUMMARY -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Professional Summary</h2>
+
+<p>
+Aspiring Data Engineer with AI integration expertise, experienced in designing scalable ETL pipelines, performing advanced data analytics, and deploying cloud-enabled data solutions. Skilled in modern data architectures, cloud-native services, and Generative AI integration. Passionate about building secure, scalable, and data-driven systems aligned with cloud-first and AI-powered digital transformation initiatives.
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Skills Summary</h2>
+
+<div class="grid">
+
+<div>
+<b>Languages</b><br>
+Python, SQL, JavaScript (ES6), HTML, CSS
+</div>
+
+<div>
+<b>AI & Generative AI</b><br>
+LLM Integration, LangChain, AI Data Extraction, Microsoft Agent Framework
+</div>
+
+<div>
+<b>Libraries</b><br>
+Pandas, NumPy, Scikit-learn, Matplotlib, PySpark, Flask, Streamlit
+</div>
+
+<div>
+<b>Backend & APIs</b><br>
+Python Backend, REST APIs, AI API Integration, Data Processing Pipelines
+</div>
+
+<div>
+<b>Cloud & Platforms</b><br>
+AWS, Azure, Git, GitHub, Docker, CI/CD, JIRA
+</div>
+
+<div>
+<b>Data & Analytics</b><br>
+ETL / ELT Pipelines, Data Warehousing, Data Analysis, Power BI, Tableau
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Education</h2>
+
+<p>
+
+<b>BE Electronics & Telecommunication</b><br>
+PES Modern College of Engineering | Pune, India<br>
+Score – 7.31 CGPA (First Class)<br>
+Jun 2021 – Jun 2025
+
+</p>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Work Experience</h2>
+
+<b>Junior Data Analyst</b><br>
+Hummingbytes Technologies Pvt Ltd | Nashik, India<br>
+Jun 2025 – Dec 2025
+
+<ul style="text-align:left;margin-top:15px">
+
+<li>Designed and implemented ETL workflows for structured datasets using Python (Pandas, NumPy).</li>
+
+<li>Executed complex SQL queries to extract and transform relational data for analytics use cases.</li>
+
+<li>Built interactive dashboards in Power BI to enable real-time business insights.</li>
+
+<li>Collaborated across teams to deliver data-driven insights aligned with business objectives.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section class="section">
+
+<div class="card">
+
+<h2>Certifications</h2>
+
+<ul>
+
+<li>Python for Everybody – Coursera</li>
+<li>Full Stack Development – Udemy</li>
+<li>AWS Cloud Practitioner Essentials – AWS</li>
+<li>Data Visualization with Power BI – Simplilearn</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section">
+
+<div class="card project">
+
+<h2>Projects</h2>
+
+<a href="https://github.com/DiveshZope08/Amazon-Prime-Video-Dashboard-using-Power-BI" target="_blank">
+Sales Data Dashboard
+</a>
+
+<p>
+Developed an interactive Power BI dashboard analyzing streaming data using Power Query and DAX.
+<br>Tech: Power BI, SQL, Excel
+</p>
+
+<a href="https://github.com/DiveshZope08/Customer-Segmentation-alysis" target="_blank">
+Customer Segmentation Analysis
+</a>
+
+<p>
+Customer segmentation using K-Means clustering to identify customer groups for targeted marketing strategies.
+<br>Tech: Python, Pandas, Scikit-learn
+</p>
+
+<a href="https://github.com/DiveshZope08/web-traffic-analysis" target="_blank">
+Web Traffic Analysis
+</a>
+
+<p>
+Analyzed web traffic logs to identify user behavior patterns and improve data-driven decisions.
+<br>Tech: SQL, Python
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section">
+
+<div class="card contact">
+
+<h2>Connect With Me</h2>
+
+<a href="mailto:diveshzope@gmail.com">Email</a>
+
+<a href="https://www.linkedin.com/in/divesh-zope/" target="_blank">LinkedIn</a>
+
+<a href="https://github.com/DiveshZope08" target="_blank">GitHub</a>
+
+<a href="https://drive.google.com/file/d/1Lxm-ckenufgBy-_FlEUDTpfaf22HWTJg/view?usp=sharing" target="_blank">Resume</a>
+
+</div>
+
+</section>
+
+</div>
+
+<script>
+
+/* clock */
+
+function clock(){
+let d=new Date()
+document.getElementById("time").innerHTML=
+d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})
+document.getElementById("date").innerHTML=d.toDateString()
+}
+
+setInterval(clock,1000)
+clock()
+
+/* typing */
+
+const words=["Aspiring Data Engineer","AI & Data Analytics","ETL & Cloud Data Solutions"]
+
+let i=0,j=0,del=false
+
+function type(){
+
+let word=words[i]
+document.getElementById("typing").innerHTML=word.substring(0,j)
+
+if(!del) j++
+else j--
+
+if(j==word.length) del=true
+if(j==0){del=false;i=(i+1)%words.length}
+
+setTimeout(type,100)
+
+}
+
+type()
+
+/* particles */
+
+const canvas=document.getElementById("bg")
+const ctx=canvas.getContext("2d")
+
+canvas.width=window.innerWidth
+canvas.height=window.innerHeight
+
+let particles=[]
+
+for(let i=0;i<90;i++){
+
+particles.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+vx:Math.random()*1-0.5,
+vy:Math.random()*1-0.5
+})
+
+}
+
+function draw(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height)
+
+particles.forEach(p=>{
+
+p.x+=p.vx
+p.y+=p.vy
+
+ctx.beginPath()
+ctx.arc(p.x,p.y,2,0,Math.PI*2)
+ctx.fillStyle="#38bdf8"
+ctx.fill()
+
+particles.forEach(p2=>{
+
+let dist=Math.hypot(p.x-p2.x,p.y-p2.y)
+
+if(dist<120){
+
+ctx.beginPath()
+ctx.moveTo(p.x,p.y)
+ctx.lineTo(p2.x,p2.y)
+ctx.strokeStyle="rgba(56,189,248,0.2)"
+ctx.stroke()
+
+}
+
+})
+
+})
+
+requestAnimationFrame(draw)
+
+}
+
+draw()
+
+/* tilt */
+
+document.querySelectorAll(".card").forEach(card=>{
+
+card.addEventListener("mousemove",e=>{
+
+const r=card.getBoundingClientRect()
+
+const x=e.clientX-r.left
+const y=e.clientY-r.top
+
+const cx=r.width/2
+const cy=r.height/2
+
+const rx=(y-cy)/15
+const ry=(cx-x)/15
+
+card.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`
+
+})
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform="rotateX(0) rotateY(0)"
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
